@@ -1,59 +1,28 @@
-# Welcome to My GitHub!
+# Juan Sebastian Giraldo Duque
 
-Hi there! 👋 I'm a **Systems Engineer** with a passion for crafting innovative embedded solutions. My expertise lies in creating low-power hardware designs, developing robust firmware, and pushing the boundaries of **embedded Linux**.
+Senior embedded systems engineer based in Colombia. I build connected devices end to end: C/C++ firmware on microcontrollers, Yocto-based embedded Linux, wireless stacks, and the test and production tooling around them.
 
----
+### What I work with
 
-### 🌟 **About Me**
+- **Microcontrollers:** STM32, ESP32 (ESP-IDF), Nordic nRF52/nRF91, Silicon Labs EFR32, TI CC1352, Microchip PIC
+- **Firmware & RTOS:** C, C++, Zephyr, FreeRTOS, bare-metal, MCUboot and OTA updates, low-power design
+- **Embedded Linux:** Yocto (custom BSPs, kernel drivers, U-Boot, wic images), Debian images, OpenWrt, NVIDIA Jetson
+- **Connectivity:** BLE, Thread / OpenThread, Matter, Wi-Fi HaLow, Wi-SUN, LTE-M / NB-IoT, MQTT, CoAP / LwM2M, DLMS/COSEM
+- **Imaging & tools:** USB UVC thermal cameras, GStreamer, Qt, Python, Docker, CI/CD
 
-- 🎯 **Embedded Systems Specialist**: Designing efficient, low-power systems for modern applications.
-- 🛠️ **Hardware Expertise**: Skilled in low-power hardware design and system optimization.
-- 🐧 **Embedded Linux Enthusiast**: Building and optimizing Linux-based platforms for custom hardware.
-- 📡 **RF Specialist**: Proficient in wireless communication technologies under **802.11** and **802.15.4** standards.
-- 🔬 **Problem Solver**: Leveraging analytical thinking to deliver innovative solutions for complex challenges.
+### Selected projects
 
----
+- **[openwrt_ssh_mcp](https://github.com/jsebgiraldo/openwrt_ssh_mcp)**: MCP server that lets AI agents manage OpenWrt routers over SSH, with a command whitelist, audit log and Docker image.
+- **[ami-lwm2m-node](https://github.com/jsebgiraldo/ami-lwm2m-node)**: ESP32-C6 smart-metering firmware and fleet tooling. LwM2M over OpenThread, reporting to ThingsBoard Edge through a Raspberry Pi border router.
+- **[Tesis-app](https://github.com/jsebgiraldo/Tesis-app)**: SDK for an ISO/IEC 30141 IoT architecture with a Wi-Fi HaLow mesh backhaul, LwM2M/MQTT, and Modbus and DLMS/COSEM gateways.
+- **[dlms-multi-meter-bridge](https://github.com/jsebgiraldo/dlms-multi-meter-bridge)**: concurrent DLMS/COSEM meter acquisition published to ThingsBoard over MQTT.
+- **[OpenThread-LwM2M](https://github.com/jsebgiraldo/OpenThread-LwM2M)**: LwM2M client for ESP32-C6 over OpenThread, built on Anjay.
+- **[embedded-IA](https://github.com/jsebgiraldo/embedded-IA)**: multi-agent AI pipeline that builds, flashes and tests ESP32 firmware.
 
-### 🔧 **Skills & Technologies**
+### Research
 
-- **Embedded Linux**: Yocto, Buildroot, Device Drivers
-- **RTOS & Microcontrollers**: FreeRTOS & Zephyr on ST Microelectronics (STM), espressif (ESP), Nordic (nRF), Renesas (DA), Silicon Labs, Texas Instruments
-- **Wireless Communications**: Wi-Fi (802.11), Zigbee/Thread (802.15.4), BLE, Wi-SUN, LTE 4G, NB-IoT, Cat-M
-- **Low-Power Design**: Circuit optimization, energy-efficient systems
-- **Programming Languages**: C, C++, Python, Bash
-- **Tools**: Git, Docker, CI/CD, PCB Design (Altium, KiCAD)
-- **Data Analysis**: Least squares optimization, RF tuning
+M.Sc. in Industrial Automation, Universidad Nacional de Colombia. Thesis: *Design and Experimental Evaluation of a Multiprotocol Edge-Centric IoT Architecture for Advanced Metering Infrastructure (AMI)*.
 
----
+### Elsewhere
 
-### 📂 **Highlighted Projects**
-
-1. **Low-Power IoT Gateway**
-   - Built an energy-efficient gateway integrating 802.11 and 802.15.4 radios.
-   - Customized Linux kernel and drivers for seamless RF communication.
-
-2. **Mesh Networking Optimization**
-   - Developed a robust mesh network leveraging 802.15.4.
-   - Enhanced performance using least squares optimization for parameter tuning.
-
-3. **Embedded TestJig Framework**
-   - Designed a modular test system for hardware validation.
-   - Centralized firmware management for multiple DUTs.
-
-4. **RF Signal Tuning Tool**
-   - Created a Python-based tool for fine-tuning RF modules.
-   - Improved performance and reduced interference in multi-device environments.
-
----
-
-### 📫 **Let's Connect**
-
-Feel free to reach out if you share a passion for embedded systems, Linux, or RF technologies. Collaborations and discussions are always welcome!
-
-- 🌐 [Portfolio Website](#)
-- 💼 [LinkedIn](#)
-- ✉️ [Email](#)
-
----
-
-### 🚀 "Designing the future, one embedded system at a time."
+[LinkedIn](https://www.linkedin.com/in/jsebgiraldo)
