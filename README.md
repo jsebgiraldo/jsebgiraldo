@@ -13,8 +13,8 @@ Senior embedded systems engineer based in Colombia. I build connected devices en
 ### Selected projects
 
 - **[openwrt_ssh_mcp](https://github.com/jsebgiraldo/openwrt_ssh_mcp)**: MCP server that lets AI agents manage OpenWrt routers over SSH, with a command whitelist, audit log and Docker image.
-- **[ami-lwm2m-node](https://github.com/jsebgiraldo/ami-lwm2m-node)**: ESP32-C6 smart-metering firmware and fleet tooling. LwM2M over OpenThread, reporting to ThingsBoard Edge through a Raspberry Pi border router.
-- **[Tesis-app](https://github.com/jsebgiraldo/Tesis-app)**: SDK for an ISO/IEC 30141 IoT architecture with a Wi-Fi HaLow mesh backhaul, LwM2M/MQTT, and Modbus and DLMS/COSEM gateways.
+- **[ami-lwm2m-node](https://github.com/jsebgiraldo/ami-lwm2m-node)**: Zephyr firmware and fleet tooling for ESP32-C6 smart-metering nodes: DLMS/COSEM over RS-485, LwM2M over OpenThread, reporting to ThingsBoard Edge.
+- **[Tesis-app](https://github.com/jsebgiraldo/Tesis-app)**: thesis workspace with ESP32-C6 LwM2M firmware (Anjay), a Python DLMS/COSEM reader and bridge, and Docker stacks for ThingsBoard, ThingsBoard Edge and Leshan.
 - **[dlms-multi-meter-bridge](https://github.com/jsebgiraldo/dlms-multi-meter-bridge)**: concurrent DLMS/COSEM meter acquisition published to ThingsBoard over MQTT.
 - **[OpenThread-LwM2M](https://github.com/jsebgiraldo/OpenThread-LwM2M)**: LwM2M client for ESP32-C6 over OpenThread, built on Anjay.
 - **[embedded-IA](https://github.com/jsebgiraldo/embedded-IA)**: multi-agent AI pipeline that builds, flashes and tests ESP32 firmware.
